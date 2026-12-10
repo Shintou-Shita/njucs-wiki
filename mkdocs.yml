@@ -21,6 +21,7 @@ nav:
     - 第一学期:
       - 微积分1: Course/Calculus I.md
       - 计算机程序的构造与解释: Course/SICP.md
+      - 问题求解（一）: Course/Problem Solving I.md
     - 第二学期:
       - 离散数学1: Course/Discrete Mathematics I.md
   - 友链: links.md
